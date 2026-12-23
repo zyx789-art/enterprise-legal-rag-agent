@@ -92,3 +92,10 @@ uv run python scripts/train_qlora.py --base-model Qwen/Qwen2.5-3B-Instruct --max
 ```powershell
 uv run pytest -v
 ```
+
+## 7. 小组成员与贡献分工
+
+| 成员 | 学号 | 贡献占比 | 负责模块与核心工作 |
+| :--- | :--- | :---: | :--- |
+| 赵彦欣 | `SZ2616128` | 50% | 系统总体架构、LangGraph 多智能体编排、引用与拒答守卫、本地 Ollama 部署与检索阈值校准 |
+| 徐蕊 | `SX2616117` | 50% | 5,505 条法律合规数据清洗与评测集构建、法条分块与混合检索、FastAPI + Streamlit Demo、量化消融评测与报告 |
